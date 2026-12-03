@@ -1,0 +1,15 @@
+{
+  "id": "adpulse",
+  "name": {
+    "en": "AdPulse",
+    "fr": "AdPulse",
+    "es": "AdPulse",
+    "de": "AdPulse",
+    "zh": "AdPulse",
+    "ja": "AdPulse"
+  },
+  "type": "page",
+  "icon": "trending-up",
+  "version": "1.0.0",
+  "api": 1
+}
