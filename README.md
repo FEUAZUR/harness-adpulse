@@ -74,8 +74,8 @@ An agent (or a script) can add a line to the log. Each line is a JSON object app
 - **Meta (graph.facebook.com)**: it reads your campaigns, ad sets, ads (with their thumbnails) and their insights.
   It sends a status change only when you click a pause or reactivate button and confirm.
 - **Nothing else**: no other server and no analytics. Sales are read from your own Harness webhook. Meta answers
-  are cached in the extension's folder (5 minutes to 1 hour depending on the period, and the Refresh button skips
-  the cache).
+  are cached in the extension's folder for 5 minutes, the page reloads them every 5 minutes, and the Refresh
+  button skips the cache.
 - The thumbnails are loaded by your browser from Meta's servers.
 
 ## Install

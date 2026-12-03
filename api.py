@@ -29,7 +29,7 @@ LIVE = {"ACTIVE", "WITH_ISSUES"}
 REVIEW = {"IN_PROCESS", "PENDING_REVIEW", "PREAPPROVED"}
 META_SOURCES = ("facebook", "fb", "instagram", "ig", "meta", "messenger", "audience_network")
 DEFAULTS = {"account": "", "webhook": "Ad sales", "net_rate": 100.0, "cpa_max": None}
-TTL = {"today": 300, "yesterday": 1800, "last_7d": 900, "this_month": 600, "lifetime": 3600, "custom": 900}
+TTL = {"today": 300, "yesterday": 300, "last_7d": 300, "this_month": 300, "lifetime": 300, "custom": 300}
 
 
 # ---------------------------------------------------------------- small helpers
@@ -328,7 +328,7 @@ def _data(ctx, query):
     if period not in PERIODS and period != "custom":
         period = "this_month"
     try:
-        st, at = _cached(ctx, f"structure:{act}", 900, fresh, lambda: _structure(token, act))
+        st, at = _cached(ctx, f"structure:{act}", 300, fresh, lambda: _structure(token, act))
         if period == "custom":
             stats, _ = _cached(ctx, f"ins:{act}:{d_from}:{d_to}", TTL["custom"], fresh,
                                lambda: _insights(token, act, since=d_from.isoformat(), until=d_to.isoformat()))
